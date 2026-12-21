@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>الأقنعة المخفية</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Lalezar&display=swap">
+<style>
+:root{--bg:#f6f1ff;--cd:#fff;--tx:#1d1530;--mu:#6b5d88;--ac:#e0306a;--a2:#b87d00;--ok:#14a86b;--bd:#ddd0f5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14101f;--cd:#221a36;--tx:#f4eefc;--mu:#a99cc4;--ac:#ff5d8f;--a2:#ffc857;--ok:#3ddc97;--bd:#3a2f58}}
+:root[data-theme="dark"]{--bg:#14101f;--cd:#221a36;--tx:#f4eefc;--mu:#a99cc4;--ac:#ff5d8f;--a2:#ffc857;--ok:#3ddc97;--bd:#3a2f58}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,Arial,sans-serif;overflow-x:hidden}
+.w{max-width:520px;margin:auto;padding:10px 14px 40px;position:relative;z-index:1}
+.c{background:var(--cd);border:1px solid var(--bd);border-radius:18px;padding:14px;margin:10px 0;animation:in .35s}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+h2,h3{margin:.2em 0}.mu{color:var(--mu);font-size:.9em}.ok{color:var(--ok);font-weight:700}.ac{color:var(--ac)}.er{color:var(--ac);min-height:1.2em}
+.b{display:block;width:100%;margin:8px 0;padding:12px;border:0;border-radius:14px;background:var(--ac);color:#fff;font:700 1em Cairo,sans-serif;cursor:pointer}
+.b.s{background:transparent;color:var(--tx);border:1px solid var(--bd)}.b.sm,.sm{display:inline-block;width:auto;padding:6px 12px;font-size:.85em}
+button.sm{border-radius:12px;border:1px solid var(--bd);background:transparent;color:var(--tx);font-family:inherit;cursor:pointer}
+input,select,textarea{width:100%;box-sizing:border-box;margin:5px 0 10px;padding:10px;border-radius:12px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:1em Cairo,sans-serif}
+input[type=range]{padding:0}input[type=checkbox]{width:auto;margin-inline-end:8px}
+textarea{height:70px;resize:none}label{font-weight:700;font-size:.9em}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chips span{background:var(--bg);border:1px solid var(--bd);border-radius:20px;padding:3px 10px;font-size:.8em}
+.mks{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.mk{font-size:1.6em;width:52px;height:52px;border-radius:14px;border:2px solid var(--bd);background:var(--bg);cursor:pointer}.mk.on{border-color:var(--ac);transform:scale(1.1)}.mk:disabled{opacity:.25}
+.code{font:900 2.4em monospace;letter-spacing:.25em;text-align:center;color:var(--ac);direction:ltr;margin:6px 0}
+.pl,.rv{padding:8px 10px;border-radius:12px;background:var(--bg);margin:6px 0;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.rv small{width:100%;color:var(--mu)}.rv select{width:55%;margin:0}
+.top{display:flex;justify-content:space-between;align-items:center}.tm{background:var(--ac);color:#fff;border-radius:20px;padding:3px 12px;font-weight:700}
+.chat{max-height:42vh;overflow:auto;margin-bottom:10px}.m{background:var(--bg);border-radius:14px;padding:8px 12px;margin:6px 0}.m p{margin:4px 0 0;word-break:break-word}.m small{color:var(--mu)}.sep{text-align:center;color:var(--mu);font-size:.8em;margin:8px 0}
+.row{display:flex;gap:8px}.row .b{margin:4px 0}
+.cur{width:100%;display:block;height:46px}.cl{transform-origin:0 0;animation:sw 4s ease-in-out infinite alternate}.cr{transform-origin:100% 0;animation:sw 4s ease-in-out infinite alternate-reverse}
+@keyframes sw{to{transform:scaleX(.88)}}
+.hero{font-size:4em;text-align:center;animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px) rotate(6deg)}}
+#bg span{position:fixed;font-size:2em;opacity:.12;animation:fl linear infinite;z-index:0}@keyframes fl{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-20vh) rotate(360deg)}}
+#ov{display:none;position:fixed;inset:0;z-index:9;background:var(--bg);flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+#n{font:900 7em/1 Cairo,sans-serif;color:var(--ac);animation:pop 1s infinite}@keyframes pop{from{transform:scale(1.5);opacity:.3}to{transform:scale(1);opacity:1}}
+.spot{position:fixed;top:0;width:60vw;height:100vh;z-index:0;opacity:.14;pointer-events:none;background:linear-gradient(180deg,var(--a2),transparent 70%);clip-path:polygon(45% 0,55% 0,100% 100%,0 100%);transform-origin:50% 0;animation:beam 6s ease-in-out infinite alternate}.spot.l{left:-10vw}.spot.r{right:-10vw;animation-direction:alternate-reverse}
+@keyframes beam{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+#bg i{position:fixed;width:6px;height:6px;border-radius:50%;background:var(--a2);opacity:.5;animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:0;transform:scale(2)}}
+.dance{display:flex;justify-content:center;gap:10px;font-size:2.2em;margin:8px 0}.dance span{animation:jig 1.2s ease-in-out infinite}@keyframes jig{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-14px) rotate(8deg)}}
+.dots:after{content:'';animation:dt 1.4s steps(4) infinite}@keyframes dt{0%{content:''}25%{content:'.'}50%{content:'..'}75%{content:'...'}}
+#wl{position:fixed;inset:0;z-index:10;background:radial-gradient(circle at 50% 30%,#3a1259,#0e0818);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;overflow:hidden;transition:background 1.6s}
+#wl .p{position:absolute;top:0;width:50%;height:100%;background:linear-gradient(90deg,#7a0c2e,#c4194f);z-index:2;transition:transform 1.6s cubic-bezier(.7,0,.2,1)}#wl .p.a{right:0}#wl .p.b2{left:0}
+#wl.open{background:transparent}#wl.open .p.a{transform:translateX(100%)}#wl.open .p.b2{transform:translateX(-100%)}
+#wl .t{font:900 3em/1.1 Cairo,sans-serif;background:linear-gradient(90deg,#ffc857,#ff5d8f);-webkit-background-clip:text;background-clip:text;color:transparent;animation:glow 2s infinite alternate}@keyframes glow{to{filter:drop-shadow(0 0 14px #ff5d8f)}}
+.orb{position:relative;width:200px;height:200px;margin:0 auto 10px}.orb span{position:absolute;left:50%;top:50%;font-size:2.4em;margin:-.6em;animation:orb 7s linear infinite}
+@keyframes orb{from{transform:rotate(var(--r)) translateX(80px) rotate(calc(-1*var(--r)))}to{transform:rotate(calc(var(--r) + 360deg)) translateX(80px) rotate(calc(-1*(var(--r) + 360deg)))}}
+.cf{position:fixed;top:-30px;font-size:1.5em;z-index:5;pointer-events:none;animation:cfd linear forwards}@keyframes cfd{to{transform:translateY(110vh) rotate(720deg)}}
+:root{--bg:#f4f1ea;--cd:#ffffff;--tx:#14141f;--mu:#6a6a80;--ac:#e0112f;--a2:#b38f00;--ok:#0e9f6e;--bd:#d8d3c4}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c0c14;--cd:#171722;--tx:#ffffff;--mu:#a4a6bd;--ac:#ff2e4d;--a2:#ffd400;--ok:#2be3a0;--bd:#2e2e44}}
+:root[data-theme="dark"]{--bg:#0c0c14;--cd:#171722;--tx:#ffffff;--mu:#a4a6bd;--ac:#ff2e4d;--a2:#ffd400;--ok:#2be3a0;--bd:#2e2e44}
+h2,h3,.code,.tm,#n,#wl .t,.b{font-family:Lalezar,Cairo,sans-serif;font-weight:400}
+h2{font-size:1.8em}h3{font-size:1.4em}
+.c{border:2px solid var(--bd);border-radius:14px;box-shadow:0 4px 0 rgba(0,0,0,.28)}
+.b{border-radius:12px;font-size:1.25em;letter-spacing:.3px;box-shadow:0 5px 0 rgba(0,0,0,.45);transition:transform .08s,box-shadow .08s}.b:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.45)}
+.b.s{box-shadow:none;border:2px solid var(--bd);color:var(--tx)}.b.s:active{transform:scale(.98)}
+input,select,textarea{border:2px solid var(--bd);border-radius:10px}input:focus,select:focus,textarea:focus{outline:none;border-color:var(--a2)}
+.chips span{border-radius:6px;border:1px dashed var(--bd)}
+.code{border:2px dashed var(--a2);border-radius:10px;padding:2px 0;color:var(--a2)}
+.mk{border-radius:12px;border-width:2px}.mk.on{border-color:var(--a2);background:rgba(255,212,0,.2);transform:scale(1.1) rotate(-4deg)}
+.m{border-radius:6px 14px 14px 6px;border-right:4px solid var(--ac)}.pl,.rv{border-radius:10px;border:1px solid var(--bd)}
+.tm{border-radius:8px;font-size:1.2em;padding:2px 14px;box-shadow:0 3px 0 rgba(0,0,0,.4);animation:tk 1s ease-in-out infinite}@keyframes tk{50%{transform:scale(1.08)}}
+.cl,.cr{fill:#d1142b}
+#wl{background:radial-gradient(circle at 50% 35%,#2a0a12,#07070b)}
+#wl .p{background:repeating-linear-gradient(90deg,#b30f24 0 26px,#d1142b 26px 52px)}
+#wl .t{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#ffd400;animation:none;filter:none;font-size:3.8em;text-shadow:3px 3px 0 #d1142b,6px 6px 0 rgba(0,0,0,.4)}
+</style></head><body>
+<svg class="cur" viewBox="0 0 400 46" preserveAspectRatio="none"><path class="cl" d="M0 0H200Q180 24 190 46H0Z" fill="#b3123f"/><path class="cr" d="M400 0H200Q220 24 210 46H400Z" fill="#b3123f"/></svg>
+<div class="spot l"></div><div class="spot r"></div><div id="bg"></div>
+<div id="wl"><div class="p a"></div><div class="p b2"></div><div class="in" style="position:relative;z-index:3;transition:opacity .5s"><div class="orb"><span style="--r:0deg">🦊</span><span style="--r:72deg">🦉</span><span style="--r:144deg">🃏</span><span style="--r:216deg">🐱</span><span style="--r:288deg">👻</span></div><div class="t">الأقنعة المخفية</div><p style="font-size:1.1em;margin:12px 0 22px">المسرح جاهز… اتخفّى · اتكلّم · خمّن مين ورا القناع</p><button class="b" style="max-width:260px;margin:auto" onclick="enterGame()">ادخل المسرح 🎭</button></div></div>
+<div id="ov"><div id="n">3</div><h2>🎭 إنتو مين؟ وإحنا مين؟</h2><p id="ph" class="mu"></p><button class="sm" onclick="skip()">تخطي ⏭</button></div>
+<div class="w" id="app"></div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+// === حط إعدادات مشروع Firebase بتاعك هنا (من Project settings > Your apps > Web) ===
+const FB={apiKey:"AIzaSyDAJE6XHxMu7E2gQ5VsljdRwRNvUtaAUN0",authDomain:"masks-game.firebaseapp.com",projectId:"masks-game",appId:"1:686760429439:web:7336fe113230a4c5ad7c4a"};
+</script>
+<script>
+const $=s=>document.querySelector(s),X=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=['🦊','🦉','🃏','🐱','🐼','🐙','🦄','👻','🐸','🤖'];
+const PH=['الأقنعة هتقع… والسر هيتكشف','مين فيكم الكدّاب؟','كل واحد وراه حكاية','متثقش في أي حد!','القناع بيخبّي والكلام بيفضح','افتكر: الكل بيراقب الكل','اللي بيضحك كتير غالباً بيخبّي حاجة'];
+let db,uid,S={},U=[],busy=0,selMask=MK[0],skipCb=null;
+const R=()=>S.room,act=()=>Object.values(S.pl||{}).filter(p=>p.st==='in'),isH=()=>R()&&R().host===uid,root=()=>$('#app');
+const nc=s=>String(s).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);
+const gen=()=>Array.from({length:6},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.random()*32|0]).join('');
+const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}return null};
+const err=m=>{const e=$('#er');if(e)e.textContent=m};
+for(let i=0;i<10;i++){const s=document.createElement('span');s.textContent=MK[i];s.style.cssText=`left:${i*10}%;animation-duration:${14+i*3}s;animation-delay:-${i*4}s`;$('#bg').appendChild(s)}
+for(let i=0;i<18;i++){const s=document.createElement('i');s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:-${Math.random()*3}s`;$('#bg').appendChild(s)}
+function cd(cb){const o=$('#ov');skipCb=cb;$('#ph').textContent=PH[Math.random()*PH.length|0];o.style.display='flex';let n=3;$('#n').textContent=n;const i=setInterval(()=>{n--;if(!skipCb){clearInterval(i);return}if(n<=0){clearInterval(i);skip()}else $('#n').textContent=n},1000)}
+function skip(){const c=skipCb;skipCb=null;$('#ov').style.display='none';c&&c()}
+function unsub(){U.forEach(f=>f());U=[]}
+function enterGame(){const w=$('#wl');w.classList.add('open');w.querySelector('.in').style.opacity=0;setTimeout(()=>w.remove(),1800)}
+const DN='<div class="dance">'+MK.slice(0,5).map((m,i)=>`<span style="animation-delay:${i*.2}s">${m}</span>`).join('')+'</div>';
+function boom(){const E=['🎉','🎊','✨','🎭','🏆'];for(let i=0;i<36;i++){const s=document.createElement('span');s.className='cf';s.textContent=E[i%5];s.style.cssText=`left:${Math.random()*100}%;animation-duration:${2.5+Math.random()*2.5}s;animation-delay:${Math.random()}s`;document.body.appendChild(s);setTimeout(()=>s.remove(),6000)}}
+async function rematch(){const r=R();try{const c=gen();await db.doc('rooms/'+c).set({code:c,host:uid,status:'lobby',round:0,rounds:r.rounds,max:r.max,dur:r.dur,vm:r.vm,appr:r.appr,lock:false,endsAt:0,created:Date.now()});for(const p of act())await db.doc(`rooms/${c}/players/${p.id}`).set({name:p.name,nick:p.nick,mask:p.mask,st:'in',t:Date.now()});await db.doc('rooms/'+S.code).update({next:c})}catch(e){}}
+function home(){unsub();S={key:'home'};const last=ls('mk_last')||'';root().innerHTML=`<div class="c"><div class="hero">🎭</div><h2 style="text-align:center">الأقنعة المخفية</h2><p class="mu" style="text-align:center">اتخفّوا ورا أقنعة واتكلموا، وخمّنوا مين ورا كل قناع. كل تخمين صح = +10 نقاط!</p>
+<button class="b" onclick="cform()">🎪 إنشاء غرفة جديدة</button><button class="b s" onclick="jform()">🔐 دخول بكود غرفة</button>${last?`<button class="b s" onclick="enter('${X(last)}')">↩️ استئناف غرفتك (${X(last)})</button>`:''}
+<div class="chips"><span>👥 2 إلى 6 لاعبين</span><span>⏱ 30 إلى 90 ثانية</span><span>✉️ رسالة كل لفة</span><span>🚪 موافقة الأدمن</span></div></div>
+<div class="c"><b>🏆 سجل المباريات المحفوظ</b> <button class="sm" onclick="showH()">عرض السجل</button> <button class="sm" onclick="ls('mk_h',null);ls('mk_last',null);home()">مسح السجل</button><div id="hl"></div></div>`}
+async function showH(){let a=[];try{a=JSON.parse(ls('mk_h')||'[]')}catch(e){}const el=$('#hl');if(!a.length){el.textContent='مفيش مباريات محفوظة لسه.';return}el.innerHTML='';for(const c of a){let d=null;try{const s=await db.doc('rooms/'+c).get();d=s.exists?s.data():null}catch(e){}el.insertAdjacentHTML('beforeend',`<div class="pl" onclick="enter('${X(c)}')"><b>${X(c)}</b><span>${d?(d.status==='final'?'🏁 انتهت':'🎮 جارية')+' · '+d.rounds+' جولات':'غير موجودة'}</span></div>`)}}
+function mkPick(taken){return `<div class="mks">${MK.map(m=>`<button type="button" class="mk ${m===selMask?'on':''}" ${(taken||[]).includes(m)?'disabled':''} onclick="pm('${m}')">${m}</button>`).join('')}</div>`}
+function pm(m){selMask=m;document.querySelectorAll('.mk').forEach(b=>b.classList.toggle('on',b.textContent===m))}
+const idFields=t=>`<label>1️⃣ اسمك الواقعي (سري لحد الكشف)</label><input id="rn" maxlength="20"><label>2️⃣ الاسم المستعار</label><input id="nk" maxlength="14"><label>3️⃣ اختار قناعك</label>${mkPick(t)}`;
+function cform(){S.key='cf';root().innerHTML=`<div class="c"><h3>🎪 إنشاء غرفة جديدة</h3>${idFields()}
+<label>👥 الحد الأقصى للاعبين: <b id="o1">4</b></label><input id="mx" type="range" min="2" max="6" value="4" oninput="o1.textContent=this.value">
+<label>🔄 عدد الجولات: <b id="o2">2</b></label><input id="rd" type="range" min="1" max="5" value="2" oninput="o2.textContent=this.value">
+<label>⏱ مدة اللفة بالثواني: <b id="o3">60</b></label><input id="du" type="range" min="30" max="90" step="5" value="60" oninput="o3.textContent=this.value">
+<label>🗳 التصويت (الفوت)</label><select id="vm"><option value="each">آخر كل جولة</option><option value="end">آخر جميع الجولات</option></select>
+<label><input id="ap" type="checkbox">🚪 موافقة الأدمن قبل الدخول (آه / لاء)</label><div class="er" id="er"></div>
+<button class="b" onclick="mkRoom()">افتح الغرفة وادخل اللوبي 🚀</button><button class="b s" onclick="home()">العودة ✕</button></div>`}
+async function mkRoom(){const v=i=>$('#'+i).value.trim(),name=v('rn'),nick=v('nk');if(!name||!nick)return err('اكتب اسمك الواقعي والاسم المستعار');
+try{let code;for(let i=0;i<5;i++){code=gen();if(!(await db.doc('rooms/'+code).get()).exists)break}
+await db.doc('rooms/'+code).set({code,host:uid,status:'lobby',round:0,rounds:+v('rd'),max:+v('mx'),dur:+v('du'),vm:v('vm'),appr:$('#ap').checked,lock:false,endsAt:0,created:Date.now()});
+await db.doc(`rooms/${code}/players/${uid}`).set({name,nick,mask:selMask,st:'in',t:Date.now()});go(code)}catch(e){err('حصلت مشكلة في الحفظ، جرب تاني ('+(e.code||'')+')')}}
+function jform(code,msg){S.key='jf';root().innerHTML=`<div class="c"><h3>🔐 دخول بكود الغرفة</h3><p class="mu">اكتب كود من 6 حروف أو أرقام (يدعم الأرقام العربية ٠-٩).</p><input id="cd" class="code" value="${X(code||'')}" maxlength="12" oninput="this.value=nc(this.value)"><div class="er" id="er">${X(msg||'')}</div><button class="b" onclick="enter($('#cd').value)">تحقق من الكود ✓</button><button class="b s" onclick="home()">العودة ✕</button></div>`}
+async function enter(code){code=nc(code);if(code.length<6)return jform(code,'الكود لازم يكون 6 حروف أو أرقام');
+try{const s=await db.doc('rooms/'+code).get();if(!s.exists)return jform(code,'الكود ده مش موجود ❌');
+if((await db.doc(`rooms/${code}/players/${uid}`).get()).exists)return go(code);
+const r=s.data(),q=await db.collection(`rooms/${code}/players`).get(),ps=q.docs.map(d=>d.data());
+if(r.lock)return jform(code,'🔒 الدخول مقفول من الأدمن');if(r.status!=='lobby')return jform(code,'اللعبة بدأت بالفعل');if(ps.filter(p=>p.st!=='no').length>=r.max)return jform(code,'الغرفة مليانة 👥');
+const free=MK.find(m=>!ps.some(p=>p.mask===m));selMask=free||MK[0];S.key='id';
+root().innerHTML=`<div class="c"><h3>🎭 جهّز هويتك السرية</h3>${idFields(ps.map(p=>p.mask))}<div class="er" id="er"></div><button class="b" onclick="joinNow('${code}')">دخول الغرفة الآن 🚀</button><button class="b s" onclick="home()">العودة ✕</button></div>`}catch(e){jform(code,'مشكلة في الاتصال، جرب تاني')}}
+async function joinNow(code){const v=i=>$('#'+i).value.trim(),name=v('rn'),nick=v('nk');if(!name||!nick)return err('اكتب اسمك الواقعي والاسم المستعار');
+try{const r=(await db.doc('rooms/'+code).get()).data(),q=await db.collection(`rooms/${code}/players`).get(),ps=q.docs.map(d=>d.data());
+if(ps.some(p=>p.nick===nick))return err('الاسم المستعار ده مستخدم، اختار غيره');if(ps.some(p=>p.mask===selMask))return err('القناع ده اتاخد، اختار غيره');
+await db.doc(`rooms/${code}/players/${uid}`).set({name,nick,mask:selMask,st:r.appr?'pending':'in',t:Date.now()});go(code)}catch(e){err('مقدرتش أدخل، جرب تاني')}}
+function go(code){unsub();ls('mk_last',code);try{const a=JSON.parse(ls('mk_h')||'[]').filter(x=>x!==code);a.unshift(code);ls('mk_h',JSON.stringify(a.slice(0,20)))}catch(e){}
+S={room:null,pl:{},msgs:[],votes:[],code,key:'load',ok:{}};root().innerHTML='<div class="c">⏳ جاري فتح الغرفة…</div>';cd(()=>sub(code))}
+function sub(code){const d=db.doc('rooms/'+code),mk=k=>()=>{S.ok[k]=1;route()};
+U=[d.onSnapshot(s=>{S.room=s.exists?s.data():null;S.ok.r=1;route()}),
+d.collection('players').onSnapshot(q=>{S.pl={};q.docs.forEach(x=>S.pl[x.id]=Object.assign({id:x.id},x.data()));S.ok.p=1;route()}),
+d.collection('msgs').onSnapshot(q=>{S.msgs=q.docs.map(x=>x.data()).sort((a,b)=>a.t-b.t);S.ok.m=1;route()}),
+d.collection('votes').onSnapshot(q=>{S.votes=q.docs.map(x=>x.data());S.ok.v=1;route()})]}
+const hasSent=()=>S.msgs.some(m=>m.round===R().round&&m.from===uid),hasV=()=>S.votes.some(v=>v.round===R().round&&v.by===uid);
+const back='<button class="b s" onclick="home()">🏠 الرئيسية</button>';
+function route(){if(!S.ok||!(S.ok.r&&S.ok.p&&S.ok.m&&S.ok.v))return;const r=R();let k,h;
+if(!r){k='gone';h=()=>'<div class="c">الغرفة مش موجودة.</div>'+back}
+else{const m=S.pl[uid];
+if(!m){k='x';h=()=>'<div class="c">إنت مش في الغرفة دي.</div>'+back}
+else if(m.st==='pending'){k='wait';h=()=>'<div class="c"><h3>🚪 غرفة الانتظار</h3><div class="code">'+r.code+'</div>'+DN+'<p class="ok">✊ بتدق على باب المسرح… مستني موافقة الأدمن<span class="dots"></span></p></div>'+back}
+else if(m.st==='no'){k='rej';h=()=>'<div class="c"><h3>الأدمن قال لاء 🚫</h3><p>تم رفض طلب دخولك.</p></div>'+back}
+else if(r.status==='lobby'){k='lobby'+r.lock+isH();h=lobby}
+else if(r.status==='round'){k='round'+r.round+hasSent();h=round}
+else if(r.status==='vote'){k='vote'+r.round+hasV();h=vote}
+else if(r.status==='reveal'){k='rv'+r.round+!!r.scores;h=reveal}
+else{k='final'+(r.next||'');h=final}}
+if(k!==S.key){S.key=k;root().innerHTML=h();if(k==='final')boom()}patch()}
+function plHtml(){return act().map(p=>`<div class="pl"><span>${p.mask} <b>${X(p.nick)}</b>${p.id===R().host?' 👑':''}${p.id===uid?' (إنت)':''}</span>${isH()&&p.id!==uid&&R().status==='lobby'?`<button class="sm" onclick="setSt('${X(p.id)}','no')">طرد ✕</button>`:''}</div>`).join('')}
+function pendHtml(){const a=Object.values(S.pl).filter(p=>p.st==='pending');return a.length?`<button class="sm" onclick="setAll('in')">قبول الكل ✓</button> <button class="sm" onclick="setAll('no')">رفض الكل ✕</button>`+a.map(p=>`<div class="pl"><span>${p.mask} ${X(p.nick)}</span><span><button class="sm" onclick="setSt('${X(p.id)}','in')">آه ✓</button> <button class="sm" onclick="setSt('${X(p.id)}','no')">لاء ✕</button></span></div>`).join(''):'<p class="mu">مفيش طلبات دلوقتي</p>'}
+function chatHtml(){let last=0,o='';S.msgs.forEach(m=>{if(m.round!==last){last=m.round;o+=`<div class="sep">— الجولة ${m.round} —</div>`}const f=S.pl[m.from]||{},t=S.pl[m.to];o+=`<div class="m"><b>${f.mask||''} ${X(f.nick)}</b> <small>← ${t?t.mask+' '+X(t.nick):'🌐 الكل'}</small><p>${X(m.text)}</p></div>`});return o||'<p class="mu">لسه محدش كتب… كن أول واحد 👀</p>'}
+function patch(){const g=i=>document.getElementById(i);if(g('pl'))g('pl').innerHTML=plHtml();if(g('st')){const r=R(),d=r.status==='vote'?S.votes.filter(v=>v.round===r.round).map(v=>v.by):S.msgs.filter(m=>m.round===r.round).map(m=>m.from);g('st').textContent=act().map(p=>p.mask+(d.includes(p.id)?'✅':'⏳')).join('   ')}if(g('cnt'))g('cnt').textContent=act().length+' / '+R().max;if(g('pend'))g('pend').innerHTML=pendHtml();const c=g('chat');if(c){c.innerHTML=chatHtml();c.scrollTop=c.scrollHeight}}
+function lobby(){const r=R(),link=location.href.split('#')[0]+'#'+r.code;return `<div class="c"><h3>🚪 غرفة الانتظار</h3><p class="mu" style="margin:0">🎟 كود الدخول السري للغرفة</p><div class="code">${r.code}</div><p style="text-align:center">${r.lock?'🔒 الدخول مقفول':'🟢 الدخول مفتوح لمن يملك الكود'}</p>${DN}<p class="mu" style="text-align:center">مستنيين اللاعبين<span class="dots"></span></p>
+<button class="sm" onclick="cp('${r.code}')">📋 نسخ الكود</button> <button class="sm" onclick="cp('${X(link)}')">🔗 لينك الدعوة</button> <a class="sm" style="text-decoration:none;color:var(--tx)" target="_blank" href="https://wa.me/?text=${encodeURIComponent('تعالى العب معايا الأقنعة المخفية 🎭 الكود: '+r.code+' '+link)}">واتساب 📲</a>
+<div class="chips"><span>👥 ${r.max} لاعبين</span><span>🔄 ${r.rounds} جولات</span><span>⏱ ${r.dur} ث</span><span>🗳 ${r.vm==='each'?'آخر كل جولة':'آخر الجولات'}</span>${r.appr?'<span>🚪 بموافقة الأدمن</span>':''}</div></div>
+${isH()&&r.appr?'<div class="c"><b>🚪 طلبات الدخول (آه / لاء)</b><div id="pend"></div></div>':''}
+<div class="c"><b>👥 اللاعبين</b> <span id="cnt" class="mu"></span><div id="pl"></div></div><div class="er" id="er"></div>
+${isH()?`<button class="b" onclick="start()">ابدأ اللعبة 🎭</button><button class="b s" onclick="lockT()">🔒 قفل / فتح الدخول</button>`:'<p class="mu" style="text-align:center">مستنيين الأدمن يبدأ اللعبة…</p>'}<button class="b s" onclick="home()">خروج</button>`}
+const cp=t=>{try{navigator.clipboard.writeText(t);err('اتنسخ ✓')}catch(e){err(t)}};
+const setSt=(id,st)=>db.doc(`rooms/${S.code}/players/${id}`).update({st});
+const setAll=st=>Object.values(S.pl).filter(p=>p.st==='pending').forEach(p=>setSt(p.id,st));
+const lockT=()=>db.doc('rooms/'+S.code).update({lock:!R().lock});
+function start(){if(act().length<2)return err('لازم لاعبين اتنين على الأقل');db.doc('rooms/'+S.code).update({status:'round',round:1,endsAt:Date.now()+R().dur*1000})}
+function round(){const r=R();return `<div class="c top"><b>🎭 الجولة ${r.round} / ${r.rounds}</b><span class="tm" id="tm"></span></div><div class="c"><div id="chat" class="chat"></div><div id="st" class="mu" style="margin-bottom:8px"></div>
+${hasSent()?'<p class="ok">✓ بعت رسالتك في اللفة دي! مستنيين باقي اللاعبين أو انتهاء الوقت…</p>':`<label>تسأل مين؟</label><select id="to"><option value="all">🌐 الكل</option>${act().filter(p=>p.id!==uid).map(p=>`<option value="${X(p.id)}">${p.mask} ${X(p.nick)}</option>`).join('')}</select><textarea id="tx" maxlength="200" placeholder="اكتب رسالتك (رسالة واحدة بس في اللفة)…"></textarea><button class="b" onclick="send()">إرسال</button>`}
+${isH()?'<button class="sm" onclick="adv()">تخطي وإنهاء اللفة ←</button>':''}</div>`}
+async function send(){const t=$('#tx').value.trim();if(!t)return;try{await db.doc(`rooms/${S.code}/msgs/${R().round}_${uid}`).set({round:R().round,from:uid,to:$('#to').value,text:t,t:Date.now()})}catch(e){}}
+function vote(){const r=R(),o=act().filter(p=>p.id!==uid),nm=[...o].sort((a,b)=>a.name.localeCompare(b.name,'ar'));return `<div class="c top"><b>🗳 مين ورا كل قناع؟</b><span class="tm" id="tm"></span></div><div class="c">
+${hasV()?'<p class="ok">✓ صوتك اتسجل، مستنيين الباقي…</p><div id="st" class="mu"></div>':`<p class="mu">اختار الاسم الواقعي الصح لكل قناع — كل صح +10 نقاط</p>${o.map(p=>`<div class="rv"><span>${p.mask} <b>${X(p.nick)}</b></span><select data-t="${X(p.id)}"><option value="">اختار…</option>${nm.map(q=>`<option value="${X(q.id)}">${X(q.name)}</option>`).join('')}</select></div>`).join('')}<button class="b" onclick="sendV()">تأكيد التصويت ✓</button>`}</div>`}
+async function sendV(){const g={};document.querySelectorAll('select[data-t]').forEach(s=>{if(s.value)g[s.dataset.t]=s.value});try{await db.doc(`rooms/${S.code}/votes/${R().round}_${uid}`).set({round:R().round,by:uid,g})}catch(e){}}
+function sc(){const s={};act().forEach(p=>s[p.id]=0);S.votes.forEach(v=>{for(const t in v.g||{})if(v.g[t]===t&&s[v.by]!=null)s[v.by]+=10});return s}
+const rank=s=>[...act()].sort((a,b)=>s[b.id]-s[a.id]).map((p,i)=>`<div class="pl"><span>${i?i+1+'.':'👑'} ${p.mask} ${X(p.nick)}</span><b>${s[p.id]} نقطة</b></div>`).join('');
+function reveal(){const r=R(),s=r.scores||sc();return `<div class="c"><h3>🏆 لحظة الحقيقة!</h3><p class="mu">🎭 كشف الأقنعة والنتائج</p>${act().map(p=>{const g=S.votes.filter(v=>v.round===r.round&&v.g&&v.g[p.id]===p.id).map(v=>X((S.pl[v.by]||{}).nick));return `<div class="rv"><span>${p.mask} <b>${X(p.nick)}</b> = <b class="ac">${X(p.name)}</b></span><small>${g.length?'🎯 خمّنه صح: '+g.join('، '):'محدش خمّنه 😎'}</small></div>`}).join('')}</div>
+<div class="c"><b>👑 ترتيب النقاط</b>${rank(s)}</div>${isH()?`<div class="c">${r.round<r.rounds?'<button class="b" onclick="nxt(0)">الجولة التالية ←</button>':''}<button class="b s" onclick="nxt(1)">+ جولة زيادة 🔥</button><button class="b s" onclick="fin()">النتيجة النهائية 🏁</button></div>`:'<p class="mu" style="text-align:center">الأدمن هيكمّل…</p>'}`}
+const nxt=x=>{const r=R();db.doc('rooms/'+S.code).update({status:'round',round:r.round+1,rounds:r.rounds+x,endsAt:Date.now()+r.dur*1000})};
+const fin=()=>db.doc('rooms/'+S.code).update({status:'final',scores:sc()});
+function final(){const s=R().scores||sc(),w=[...act()].sort((a,b)=>s[b.id]-s[a.id])[0];return `<div class="c"><div class="hero">🏆</div><h2 style="text-align:center">الفايز: ${w?w.mask+' '+X(w.nick)+' = '+X(w.name):''}</h2>${rank(s)}</div>${R().next?`<button class="b" onclick="go('${X(R().next)}')">▶ ادخل المباراة الجديدة</button>`:isH()?'<button class="b" onclick="rematch()">🔁 مباراة جديدة بنفس اللاعبين</button>':''}${back}`}
+async function adv(){const r=R();if(!r||busy)return;busy=1;try{const d=db.doc('rooms/'+r.code);
+if(r.status==='round'){if(r.vm==='each'||r.round>=r.rounds)await d.update({status:'vote',endsAt:Date.now()+60000});else await d.update({round:r.round+1,endsAt:Date.now()+r.dur*1000})}
+else if(r.status==='vote')await d.update({status:'reveal',scores:sc()})}catch(e){}setTimeout(()=>busy=0,1200)}
+setInterval(()=>{const r=R(),t=$('#tm');if(!r||!db)return;if(t&&r.endsAt)t.textContent='⏱ '+Math.max(0,Math.ceil((r.endsAt-Date.now())/1000))+'ث';
+if(r.host!==uid||busy)return;const n=act().length,late=r.endsAt-Date.now()<=0;
+if(r.status==='round'&&(late||S.msgs.filter(m=>m.round===r.round).length>=n))adv();
+else if(r.status==='vote'&&(late||S.votes.filter(v=>v.round===r.round).length>=n))adv()},400);
+function boot(){firebase.initializeApp(FB);root().innerHTML='<div class="c">جاري الاتصال… ⏳</div>';
+firebase.auth().onAuthStateChanged(u=>{if(!u){login();return}uid=u.uid;db=firebase.firestore();const h=nc(location.hash.slice(1));h.length===6?jform(h):home()})}
+function login(){unsub();S={key:'login'};root().innerHTML='<div class="c" style="text-align:center"><div class="hero">🎭</div><h2>الأقنعة المخفية</h2><p class="mu">سجّل دخولك بحساب جوجل عشان تلعب مع صحابك</p><button class="b" onclick="gl()">دخول بجوجل 🔐</button><div class="er" id="er"></div></div>'}
+function gl(){firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()).catch(e=>err('فشل الدخول: '+(e.code||'')))}
+boot();
+</script></body></html>
